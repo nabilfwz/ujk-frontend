@@ -5,7 +5,7 @@ import EditSiswa from "./pages/editSiswa";
 
 function App() {
   return (
-    <div>
+    <div className="min-h-screen bg-slate-50 text-slate-800">
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<DaftarSiswa />} />
